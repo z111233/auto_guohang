@@ -1,0 +1,73 @@
+# ================= 基础 URL 配置 =================
+base_url: "http://10.150.166.163:8602/index"
+#base_url: "http://10.150.175.5:8602/index"
+login_path: "/login?redirect=/system/roles"
+home_path: "/index"
+
+# ================= 登录凭证 =================
+login:
+  username: "yangfan"
+  password: "GXBxeG9+L"
+
+# ================= 登录凭证 =================
+login_zy_f:
+  username: "bjhkfxzy"
+  password: "GXBxeG9+L"
+
+login_jl_f:
+  username: "bjhkfxjl"
+  password: "GXBxeG9+L"
+
+# 风险专员
+login_zy_z:
+  username: "ghfxzy"
+  password: "GXBxeG9+L"
+
+# 风险经理
+login_jl_z:
+  username: "ghfxjl"
+  password: "GXBxeG9+L"
+  character: "国际风险经理"
+
+
+login_zrzy_z:
+    username: "zrzybbb"
+    password: "wavebach"
+    # 整改单位/部门
+    rectification_unit: '国航'
+    # 措施负责人
+    charge: '责任专员'
+
+login_zrjl_z:
+    username: "zrjlbbb"
+    password: "wavebach"
+
+# ================= 浏览器配置 =================
+browser:
+  headless: false     # false = 显示浏览器界面，true = 无头模式（后台运行）
+  slow_mo: 500        # 每个操作延迟 500 毫秒，便于观察（调试时建议开启）
+  browser_type: "chromium"  # 可选: "chromium", "firefox", "webkit"
+#  viewport:
+#    width: 1920
+#    height: 1080
+  timeout: 30000      # 全局超时 30 秒（毫秒）
+
+# ================= 截图 & 日志路径 =================
+screenshot:
+  dir: "logs/screenshots"
+  on_fail: true       # 失败时自动截图
+
+log:
+  level: "INFO"       # DEBUG, INFO, WARNING, ERROR
+  file: "logs/test.log"
+  console: true       # 是否输出到控制台
+
+# ================= Excel 配置（可选） =================
+excel:
+  default_path: "C:/Users/frank/PycharmProjects/guohang_safe/files/"
+  sheet_name: 0       # 默认第一个 sheet
+
+# ================= 自定义等待时间（可选） =================
+wait:
+  page_load: 5000     # 页面加载等待 5 秒
+  element_timeout: 10000  # 元素查找超时 10 秒

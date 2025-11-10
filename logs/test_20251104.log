@@ -1,0 +1,4 @@
+2025-11-04 15:58:04,200 - test_logger - ERROR - ❌ 没有找到登录账号，登录失败
+2025-11-04 15:58:04,480 - test_logger - ERROR - 📸 测试失败截图已保存: D:\work\auto_guohang\tests\flow_test\logs\screenshots\fail_test_risk_task_process_20251104_155804.png
+2025-11-04 16:00:27,326 - test_logger - ERROR - ❌ 没有找到登录账号，登录失败
+2025-11-04 16:00:27,640 - test_logger - ERROR - 📸 测试失败截图已保存: D:\work\auto_guohang\tests\flow_test\logs\screenshots\fail_test_risk_task_process_20251104_160027.png

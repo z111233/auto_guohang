@@ -1,0 +1,9 @@
+2025-11-03 18:15:07,627 - test_logger - ERROR - 📸 测试失败截图已保存: D:\work\auto_guohang\tests\flow_test\logs\screenshots\fail_test_risk_task_process_20251103_181507.png
+2025-11-03 18:20:41,706 - test_logger - ERROR - 📸 测试失败截图已保存: D:\work\auto_guohang\tests\flow_test\logs\screenshots\fail_test_risk_task_process_20251103_182041.png
+2025-11-03 18:20:48,088 - test_logger - ERROR - 📸 测试失败截图已保存: D:\work\auto_guohang\tests\flow_test\logs\screenshots\fail_test_risk_task_process_20251103_182047.png
+2025-11-03 18:23:40,123 - test_logger - ERROR - 📸 测试失败截图已保存: D:\work\auto_guohang\tests\flow_test\logs\screenshots\fail_test_risk_task_process_20251103_182339.png
+2025-11-03 18:24:45,639 - test_logger - ERROR - 截图失败: Page.screenshot: Target page, context or browser has been closed
+2025-11-03 18:25:04,269 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-03 18:25:06,384 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-03 18:25:06,386 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-03 18:25:06,386 - test_logger - INFO - ✅ 登录成功！

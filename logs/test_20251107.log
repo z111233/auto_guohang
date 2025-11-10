@@ -1,0 +1,355 @@
+2025-11-07 10:30:30,635 - test_logger - ERROR - 截图失败: Page.screenshot: Target page, context or browser has been closed
+2025-11-07 11:18:13,462 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 11:18:15,575 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 11:18:15,589 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 11:18:15,589 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 11:18:16,952 - test_logger - ERROR - 点击一级菜单失败：'NoneType' object has no attribute 'click'
+2025-11-07 11:18:17,162 - test_logger - ERROR - 📸 测试失败截图已保存: D:\work\auto_guohang\tests\flow_test\logs\screenshots\fail_test_risk_task_process_20251107_111816.png
+2025-11-07 11:21:33,872 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 11:21:35,999 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 11:21:36,002 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 11:21:36,002 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 11:21:36,843 - test_logger - ERROR - 点击一级菜单失败：'NoneType' object has no attribute 'click'
+2025-11-07 11:21:37,044 - test_logger - ERROR - 📸 测试失败截图已保存: D:\work\auto_guohang\tests\flow_test\logs\screenshots\fail_test_risk_task_process_20251107_112136.png
+2025-11-07 11:22:26,151 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 11:22:28,258 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 11:22:28,260 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 11:22:28,260 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 11:22:29,601 - test_logger - ERROR - 点击一级菜单失败：'NoneType' object has no attribute 'click'
+2025-11-07 11:22:29,829 - test_logger - ERROR - 📸 测试失败截图已保存: D:\work\auto_guohang\tests\flow_test\logs\screenshots\fail_test_risk_task_process_20251107_112229.png
+2025-11-07 11:24:05,009 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 11:24:07,108 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 11:24:07,113 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 11:24:07,113 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 11:24:11,531 - test_logger - ERROR - 点击一级菜单失败：'NoneType' object has no attribute 'click'
+2025-11-07 11:24:11,748 - test_logger - ERROR - 📸 测试失败截图已保存: D:\work\auto_guohang\tests\flow_test\logs\screenshots\fail_test_risk_task_process_20251107_112411.png
+2025-11-07 11:28:05,280 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 11:28:07,376 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 11:28:07,380 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 11:28:07,380 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 11:28:12,022 - test_logger - ERROR - 点击一级菜单失败：'Locator' object has no attribute 'text'
+2025-11-07 11:28:13,286 - test_logger - ERROR - 📸 测试失败截图已保存: D:\work\auto_guohang\tests\flow_test\logs\screenshots\fail_test_risk_task_process_20251107_112812.png
+2025-11-07 11:29:05,595 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 11:29:07,692 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 11:29:07,695 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 11:29:07,695 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 11:29:09,854 - test_logger - INFO - 成功点击一级菜单
+2025-11-07 11:29:11,323 - test_logger - INFO - 成功点击二级菜单
+2025-11-07 11:29:36,903 - test_logger - INFO - ✅ 【新增危险源】步骤成功
+2025-11-07 11:29:46,613 - test_logger - INFO - ✅ 【分析评价】步骤成功
+2025-11-07 11:29:55,171 - test_logger - ERROR - ❌【制定措施】失败:Locator.click: Error: strict mode violation: locator("[aria-hidden=\"false\"] .el-select-dropdown__list").get_by_text("") resolved to 3 elements:
+    1) <path fill="currentColor" d="M384 192v640l384-320.064z"></path> aka get_by_role("treeitem", name="国航").locator("path")
+    2) <span>国航</span> aka get_by_role("option", name="国航").locator("span")
+    3) <div class="el-tree__drop-indicator"></div> aka locator("#el-id-5395-1059 div").nth(3)
+
+Call log:
+  - waiting for locator("[aria-hidden=\"false\"] .el-select-dropdown__list").get_by_text("")
+
+2025-11-07 11:30:17,468 - test_logger - ERROR - ❌【提交风险经理审批】失败:Locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for locator(".el-table__row").filter(has_text="自动化测试_2025-11-07_19").get_by_role("button").get_by_text("处理")
+
+2025-11-07 11:30:17,468 - test_logger - INFO - 🔄 正在退出登录
+2025-11-07 11:30:17,646 - test_logger - ERROR - 截图失败: Page.screenshot: Target page, context or browser has been closed
+2025-11-07 11:32:41,198 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 11:32:43,300 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 11:32:43,305 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 11:32:43,305 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 14:15:54,372 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 14:15:56,482 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 14:15:56,487 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 14:15:56,487 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 14:16:02,216 - test_logger - INFO - 成功点击一级菜单
+2025-11-07 14:16:03,665 - test_logger - INFO - 成功点击二级菜单
+2025-11-07 14:16:53,761 - test_logger - INFO - ✅ 【新增危险源】步骤成功
+2025-11-07 14:17:09,686 - test_logger - INFO - ✅ 【分析评价】步骤成功
+2025-11-07 14:17:32,474 - test_logger - INFO - ✅ 【制定措施并提交】步骤成功
+2025-11-07 14:17:54,279 - test_logger - INFO - 🔄 正在退出登录
+2025-11-07 14:18:19,452 - test_logger - ERROR - 'Logger' object has no attribute 'Error'
+2025-11-07 14:23:25,538 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 14:23:27,643 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 14:23:27,645 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 14:23:27,645 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 14:23:27,646 - test_logger - INFO - ======================执行【风险任务基本流程】 自动化测试编号：自动化测试_2025-11-07_23======================
+2025-11-07 14:23:29,810 - test_logger - INFO - 成功点击一级菜单
+2025-11-07 14:23:31,743 - test_logger - INFO - 成功点击二级菜单
+2025-11-07 14:23:58,452 - test_logger - INFO - ✅ 【新增危险源】步骤成功
+2025-11-07 14:24:08,754 - test_logger - INFO - ✅ 【分析评价】步骤成功
+2025-11-07 14:24:24,009 - test_logger - INFO - ✅ 【制定措施并提交】步骤成功
+2025-11-07 14:24:31,038 - test_logger - INFO - ▶ 本级经理审批
+2025-11-07 14:24:31,038 - test_logger - INFO - 🔄 正在退出登录
+2025-11-07 14:24:34,816 - test_logger - INFO - ✅ 已退出系统！
+2025-11-07 14:24:37,083 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 14:24:39,160 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 14:24:39,161 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 14:24:39,161 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 14:24:43,570 - test_logger - INFO - 成功点击一级菜单
+2025-11-07 14:24:44,198 - test_logger - INFO - 成功点击二级菜单
+2025-11-07 14:24:48,846 - test_logger - INFO - ▶ 责任人填写落实情况并提交
+2025-11-07 14:24:48,846 - test_logger - INFO - 🔄 正在退出登录
+2025-11-07 14:25:14,802 - test_logger - INFO - ✅ 已退出系统！
+2025-11-07 14:25:16,405 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 14:25:18,485 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 14:25:18,486 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 14:25:18,486 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 14:25:19,506 - test_logger - INFO - 成功点击一级菜单
+2025-11-07 14:25:20,123 - test_logger - INFO - 成功点击二级菜单
+2025-11-07 14:25:25,598 - test_logger - INFO - ✅ 【填写落实情况】步骤成功
+2025-11-07 14:25:25,598 - test_logger - INFO - ▶ 验证人落实验证并提交验证结果
+2025-11-07 14:25:25,598 - test_logger - INFO - 🔄 正在退出登录
+2025-11-07 14:26:00,573 - test_logger - ERROR - Timeout 30000ms exceeded.
+=========================== logs ===========================
+"commit" event fired
+"domcontentloaded" event fired
+"load" event fired
+============================================================
+2025-11-07 14:26:00,574 - test_logger - INFO - 断言测试，检查流程是否完成
+2025-11-07 14:29:21,300 - test_logger - ERROR - 点击一级菜单失败：Locator.wait_for: Timeout 200000ms exceeded.
+Call log:
+  - waiting for get_by_text("风险管理").first to be visible
+    - waiting for" http://10.150.166.163:8602/login?redirect=/index" navigation to finish...
+    - navigated to "http://10.150.166.163:8602/login?redirect=/index"
+
+2025-11-07 14:29:25,126 - test_logger - ERROR - 📸 测试失败截图已保存: D:\work\auto_guohang\tests\flow_test\logs\screenshots\fail_test_risk_task_process_20251107_142921.png
+2025-11-07 14:35:32,846 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 14:35:34,946 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 14:35:34,948 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 14:35:34,949 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 14:35:34,949 - test_logger - INFO - ======================执行【风险任务基本流程】 自动化测试编号：自动化测试_2025-11-07_24======================
+2025-11-07 14:35:37,108 - test_logger - INFO - 成功点击一级菜单
+2025-11-07 14:35:38,529 - test_logger - INFO - 成功点击二级菜单
+2025-11-07 14:36:05,969 - test_logger - INFO - ✅ 【新增危险源】步骤成功
+2025-11-07 14:36:15,724 - test_logger - INFO - ✅ 【分析评价】步骤成功
+2025-11-07 14:36:30,170 - test_logger - INFO - ✅ 【制定措施并提交】步骤成功
+2025-11-07 14:36:37,642 - test_logger - INFO - ▶ 本级经理审批
+2025-11-07 14:36:37,642 - test_logger - INFO - 🔄 正在退出登录
+2025-11-07 14:36:40,451 - test_logger - INFO - ✅ 已退出系统！
+2025-11-07 14:36:41,988 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 14:36:44,075 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 14:36:44,077 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 14:36:44,077 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 14:36:45,759 - test_logger - INFO - 成功点击一级菜单
+2025-11-07 14:36:46,362 - test_logger - INFO - 成功点击二级菜单
+2025-11-07 14:36:50,385 - test_logger - INFO - ▶ 责任人填写落实情况并提交
+2025-11-07 14:36:50,385 - test_logger - INFO - 🔄 正在退出登录
+2025-11-07 14:37:22,760 - test_logger - ERROR - Timeout 30000ms exceeded.
+2025-11-07 14:37:22,760 - test_logger - INFO - 断言测试，检查流程是否完成
+2025-11-07 14:37:52,822 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 14:37:54,948 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 14:37:54,953 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 14:37:54,953 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 14:37:54,953 - test_logger - INFO - ======================执行【风险任务基本流程】 自动化测试编号：自动化测试_2025-11-07_25======================
+2025-11-07 14:37:57,100 - test_logger - INFO - 成功点击一级菜单
+2025-11-07 14:37:57,639 - test_logger - INFO - 成功点击二级菜单
+2025-11-07 14:38:22,272 - test_logger - INFO - ✅ 【新增危险源】步骤成功
+2025-11-07 14:38:31,505 - test_logger - INFO - ✅ 【分析评价】步骤成功
+2025-11-07 14:38:45,159 - test_logger - INFO - ✅ 【制定措施并提交】步骤成功
+2025-11-07 14:38:52,336 - test_logger - INFO - ▶ 本级经理审批
+2025-11-07 14:38:52,336 - test_logger - INFO - 🔄 正在退出登录
+2025-11-07 14:39:25,161 - test_logger - ERROR - Timeout 30000ms exceeded.
+2025-11-07 14:39:25,162 - test_logger - INFO - 断言测试，检查流程是否完成
+2025-11-07 14:39:45,946 - test_logger - ERROR - 点击一级菜单失败：Locator.wait_for: Timeout 20000ms exceeded.
+Call log:
+  - waiting for get_by_text("风险管理").first to be visible
+
+2025-11-07 14:40:16,190 - test_logger - ERROR - 截图失败: Page.screenshot: Timeout 30000ms exceeded.
+Call log:
+  - taking page screenshot
+  - waiting for fonts to load...
+  - fonts loaded
+
+2025-11-07 14:42:21,654 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 14:42:23,758 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 14:42:23,762 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 14:42:23,762 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 14:42:23,762 - test_logger - INFO - ======================执行【风险任务基本流程】 自动化测试编号：自动化测试_2025-11-07_26======================
+2025-11-07 14:42:25,923 - test_logger - INFO - 成功点击一级菜单
+2025-11-07 14:42:28,129 - test_logger - INFO - 成功点击二级菜单
+2025-11-07 14:43:51,223 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 14:43:53,342 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 14:43:53,346 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 14:43:53,347 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 14:43:53,347 - test_logger - INFO - ======================执行【风险任务基本流程】 自动化测试编号：自动化测试_2025-11-07_27======================
+2025-11-07 14:43:53,347 - test_logger - INFO - ▶ 责任人填写落实情况并提交
+2025-11-07 14:43:53,347 - test_logger - INFO - 🔄 正在退出登录
+2025-11-07 14:44:27,692 - test_logger - ERROR - Timeout 30000ms exceeded.
+2025-11-07 14:44:27,692 - test_logger - INFO - 断言测试，检查流程是否完成
+2025-11-07 14:44:48,445 - test_logger - ERROR - 点击一级菜单失败：Locator.wait_for: Timeout 20000ms exceeded.
+Call log:
+  - waiting for get_by_text("风险管理").first to be visible
+
+2025-11-07 14:45:18,449 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 14:45:20,577 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 14:45:20,582 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 14:45:20,582 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 14:45:20,582 - test_logger - INFO - ======================执行【风险任务基本流程】 自动化测试编号：自动化测试_2025-11-07_28======================
+2025-11-07 14:45:20,583 - test_logger - INFO - ▶ 责任人填写落实情况并提交
+2025-11-07 14:45:20,583 - test_logger - INFO - 🔄 正在退出登录
+2025-11-07 14:45:55,333 - test_logger - ERROR - Timeout 30000ms exceeded.
+2025-11-07 14:45:55,333 - test_logger - INFO - 断言测试，检查流程是否完成
+2025-11-07 14:46:10,101 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 14:46:12,220 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 14:46:12,224 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 14:46:12,224 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 14:46:12,225 - test_logger - INFO - ======================执行【风险任务基本流程】 自动化测试编号：自动化测试_2025-11-07_29======================
+2025-11-07 14:46:12,225 - test_logger - INFO - ▶ 责任人填写落实情况并提交
+2025-11-07 14:46:12,225 - test_logger - INFO - 🔄 正在退出登录
+2025-11-07 14:46:35,046 - test_logger - ERROR - Target page, context or browser has been closed
+2025-11-07 14:46:35,046 - test_logger - INFO - 断言测试，检查流程是否完成
+2025-11-07 14:46:35,368 - test_logger - ERROR - 截图失败: Page.screenshot: Target page, context or browser has been closed
+2025-11-07 14:46:45,550 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 14:46:47,693 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 14:46:47,698 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 14:46:47,699 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 14:46:47,699 - test_logger - INFO - ======================执行【风险任务基本流程】 自动化测试编号：自动化测试_2025-11-07_30======================
+2025-11-07 14:46:47,699 - test_logger - INFO - ▶ 责任人填写落实情况并提交
+2025-11-07 14:46:47,700 - test_logger - INFO - 🔄 正在退出登录
+2025-11-07 14:47:20,789 - test_logger - ERROR - Timeout 30000ms exceeded.
+2025-11-07 14:47:20,789 - test_logger - INFO - 断言测试，检查流程是否完成
+2025-11-07 14:47:29,490 - test_logger - ERROR - 点击一级菜单失败：Locator.wait_for: Target page, context or browser has been closed
+Call log:
+  - waiting for get_by_text("风险管理").first to be visible
+
+2025-11-07 14:47:29,838 - test_logger - ERROR - 截图失败: Page.screenshot: Target page, context or browser has been closed
+2025-11-07 14:47:39,645 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 14:47:41,736 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 14:47:41,740 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 14:47:41,740 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 14:47:41,740 - test_logger - INFO - ======================执行【风险任务基本流程】 自动化测试编号：自动化测试_2025-11-07_31======================
+2025-11-07 14:47:41,740 - test_logger - INFO - ▶ 责任人填写落实情况并提交
+2025-11-07 14:47:41,741 - test_logger - INFO - 🔄 正在退出登录
+2025-11-07 14:48:23,950 - test_logger - ERROR - Timeout 30000ms exceeded.
+2025-11-07 14:48:23,951 - test_logger - INFO - 断言测试，检查流程是否完成
+2025-11-07 14:48:44,715 - test_logger - ERROR - 点击一级菜单失败：Locator.wait_for: Timeout 20000ms exceeded.
+Call log:
+  - waiting for get_by_text("风险管理").first to be visible
+
+2025-11-07 14:49:16,272 - test_logger - ERROR - 截图失败: Page.screenshot: Timeout 30000ms exceeded.
+Call log:
+  - taking page screenshot
+  - waiting for fonts to load...
+  - fonts loaded
+
+2025-11-07 14:50:23,137 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 14:50:25,247 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 14:50:25,250 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 14:50:25,251 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 14:50:25,251 - test_logger - INFO - ======================执行【风险任务基本流程】 自动化测试编号：自动化测试_2025-11-07_32======================
+2025-11-07 14:50:25,251 - test_logger - INFO - ▶ 责任人填写落实情况并提交
+2025-11-07 14:50:25,251 - test_logger - INFO - 🔄 正在退出登录
+2025-11-07 14:50:32,244 - test_logger - INFO - ✅ 已退出系统！
+2025-11-07 14:50:33,773 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 14:50:35,863 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 14:50:35,867 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 14:50:35,867 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 14:50:36,735 - test_logger - INFO - 成功点击一级菜单
+2025-11-07 14:50:37,276 - test_logger - INFO - 成功点击二级菜单
+2025-11-07 14:50:47,225 - test_logger - ERROR - Locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for locator(".el-table__row").filter(has_text="自动化测试_2025-11-07_32").get_by_role("button").get_by_text("处理")
+
+2025-11-07 14:50:47,225 - test_logger - INFO - 断言测试，检查流程是否完成
+2025-11-07 14:50:47,449 - test_logger - ERROR - 截图失败: Page.screenshot: Target page, context or browser has been closed
+2025-11-07 14:51:13,577 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 14:51:15,680 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 14:51:15,683 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 14:51:15,683 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 14:51:15,683 - test_logger - INFO - ======================执行【风险任务基本流程】 自动化测试编号：自动化测试_2025-11-07_33======================
+2025-11-07 14:51:17,332 - test_logger - INFO - 成功点击一级菜单
+2025-11-07 14:51:18,103 - test_logger - INFO - 成功点击二级菜单
+2025-11-07 14:51:41,833 - test_logger - INFO - ✅ 【新增危险源】步骤成功
+2025-11-07 14:51:51,060 - test_logger - INFO - ✅ 【分析评价】步骤成功
+2025-11-07 14:52:05,631 - test_logger - INFO - ✅ 【制定措施并提交】步骤成功
+2025-11-07 14:52:12,369 - test_logger - INFO - ▶ 本级经理审批
+2025-11-07 14:52:12,369 - test_logger - INFO - 🔄 正在退出登录
+2025-11-07 14:52:18,290 - test_logger - INFO - ✅ 已退出系统！
+2025-11-07 14:52:20,453 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 14:52:22,536 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 14:52:22,538 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 14:52:22,538 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 14:52:23,684 - test_logger - INFO - 成功点击一级菜单
+2025-11-07 14:52:24,320 - test_logger - INFO - 成功点击二级菜单
+2025-11-07 14:52:28,336 - test_logger - INFO - ▶ 责任人填写落实情况并提交
+2025-11-07 14:52:28,336 - test_logger - INFO - 🔄 正在退出登录
+2025-11-07 14:52:33,721 - test_logger - INFO - ✅ 已退出系统！
+2025-11-07 14:52:35,152 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 14:52:37,217 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 14:52:37,218 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 14:52:37,218 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 14:52:38,083 - test_logger - INFO - 成功点击一级菜单
+2025-11-07 14:52:38,704 - test_logger - INFO - 成功点击二级菜单
+2025-11-07 14:52:44,270 - test_logger - INFO - ✅ 【填写落实情况】步骤成功
+2025-11-07 14:52:44,270 - test_logger - INFO - ▶ 验证人落实验证并提交验证结果
+2025-11-07 14:52:44,270 - test_logger - INFO - 🔄 正在退出登录
+2025-11-07 14:52:52,239 - test_logger - INFO - ✅ 已退出系统！
+2025-11-07 14:52:53,680 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 14:52:55,758 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 14:52:55,760 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 14:52:55,760 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 14:52:56,620 - test_logger - INFO - 成功点击一级菜单
+2025-11-07 14:52:57,163 - test_logger - INFO - 成功点击二级菜单
+2025-11-07 14:53:04,582 - test_logger - INFO - ✅ 【落实验证】提交验证结果成功
+2025-11-07 14:53:18,015 - test_logger - INFO - ✅ 【措施更新】成功
+2025-11-07 14:53:18,016 - test_logger - INFO - 断言测试，检查流程是否完成
+2025-11-07 14:53:20,153 - test_logger - INFO - 成功点击一级菜单
+2025-11-07 14:53:20,692 - test_logger - INFO - 成功点击二级菜单
+2025-11-07 14:53:21,815 - test_logger - INFO - ✅ ======================【风险任务基本流程】执行成功======================
+2025-11-07 15:01:37,166 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 15:01:39,270 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 15:01:39,273 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 15:01:39,273 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 15:01:39,273 - test_logger - INFO - ======================执行【风险任务基本流程】 自动化测试编号：自动化测试_2025-11-07_34======================
+2025-11-07 15:01:43,031 - test_logger - INFO - ▶ 开始问题分析、分析评价、制定措施步骤
+2025-11-07 15:02:08,655 - test_logger - INFO - ✅ 【新增危险源】步骤成功
+2025-11-07 15:02:17,924 - test_logger - INFO - ✅ 【分析评价】步骤成功
+2025-11-07 15:02:31,638 - test_logger - INFO - ✅ 【制定措施并提交】步骤成功
+2025-11-07 15:02:38,877 - test_logger - INFO - ▶ 本级经理审批
+2025-11-07 15:02:38,877 - test_logger - INFO - 🔄 正在退出登录
+2025-11-07 15:02:45,196 - test_logger - INFO - ✅ 已退出系统！
+2025-11-07 15:02:46,692 - test_logger - INFO - 👤 登录本级经理
+2025-11-07 15:02:46,692 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 15:02:48,775 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 15:02:48,777 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 15:02:48,777 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 15:02:55,501 - test_logger - INFO - ▶ 责任人填写落实情况并提交
+2025-11-07 15:02:55,501 - test_logger - INFO - 🔄 正在退出登录
+2025-11-07 15:03:00,906 - test_logger - INFO - ✅ 已退出系统！
+2025-11-07 15:03:02,253 - test_logger - INFO - 👤 登录责任人员
+2025-11-07 15:03:02,253 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 15:03:04,321 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 15:03:04,323 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 15:03:04,323 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 15:03:11,899 - test_logger - INFO - ✅ 【填写落实情况】步骤成功
+2025-11-07 15:03:11,899 - test_logger - INFO - ▶ 验证人落实验证并提交验证结果
+2025-11-07 15:03:11,899 - test_logger - INFO - 🔄 正在退出登录
+2025-11-07 15:03:19,885 - test_logger - INFO - ✅ 已退出系统！
+2025-11-07 15:03:21,303 - test_logger - INFO - 👤 登录验证人员
+2025-11-07 15:03:21,304 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 15:03:23,387 - test_logger - INFO - ⏳ 等待页面跳转到: /index
+2025-11-07 15:03:23,390 - test_logger - INFO - ✅ 页面跳转成功
+2025-11-07 15:03:23,391 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 15:03:31,839 - test_logger - INFO - ✅ 【落实验证】提交验证结果成功
+2025-11-07 15:03:40,089 - test_logger - INFO - ✅ 【措施更新】成功
+2025-11-07 15:03:40,090 - test_logger - INFO - 断言测试，检查流程是否完成
+2025-11-07 15:03:44,087 - test_logger - INFO - ✅ ======================【风险任务基本流程】执行成功======================
+2025-11-07 15:16:32,542 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 15:16:34,626 - test_logger - INFO - ⏳ 等待页面跳转
+2025-11-07 15:16:34,629 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 15:16:34,629 - test_logger - INFO - ======================执行【风险任务基本流程】 自动化测试编号：自动化测试_2025-11-07_35======================
+2025-11-07 15:16:39,865 - test_logger - INFO - ▶ 开始问题分析、分析评价、制定措施步骤
+2025-11-07 15:16:56,544 - test_logger - ERROR - ❌【新增危险源】失败:Locator.click: Target page, context or browser has been closed
+2025-11-07 15:16:56,546 - test_logger - ERROR - ❌【分析评价】失败:Locator.click: Target page, context or browser has been closed
+2025-11-07 15:16:56,548 - test_logger - ERROR - ❌【制定措施】失败:Locator.click: Target page, context or browser has been closed
+2025-11-07 15:16:56,549 - test_logger - ERROR - ❌【提交风险经理审批】失败:Locator.click: Target page, context or browser has been closed
+2025-11-07 15:16:56,549 - test_logger - INFO - 🔄 正在退出登录
+2025-11-07 15:16:56,550 - test_logger - ERROR - Locator.click: Target page, context or browser has been closed
+2025-11-07 15:16:56,550 - test_logger - INFO - 进入断言测试
+2025-11-07 15:16:56,662 - test_logger - ERROR - 截图失败: Page.screenshot: Target page, context or browser has been closed
+2025-11-07 18:28:57,843 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 18:28:59,976 - test_logger - INFO - ⏳ 等待页面跳转
+2025-11-07 18:28:59,980 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 18:28:59,980 - test_logger - INFO - ======================执行【风险任务基本流程】 自动化测试编号：自动化测试_2025-11-07_37======================
+2025-11-07 18:29:05,281 - test_logger - INFO - ▶ 开始问题分析、分析评价、制定措施步骤
+2025-11-07 18:29:07,512 - test_logger - ERROR - ❌【新增风险任务】失败:Locator.type: Target page, context or browser has been closed
+2025-11-07 18:29:07,513 - test_logger - ERROR - 测试异常，中止原因：Locator.type: Target page, context or browser has been closed
+2025-11-07 18:29:07,689 - test_logger - ERROR - 截图失败: Page.screenshot: Target page, context or browser has been closed

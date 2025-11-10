@@ -1,0 +1,78 @@
+2025-11-07 17:29:22,564 - test_logger - INFO - 🔐 开始登录流程...
+2025-11-07 17:29:24,662 - test_logger - INFO - ⏳ 等待页面跳转
+2025-11-07 17:29:24,665 - test_logger - INFO - ✅ 登录成功！
+2025-11-07 17:29:24,666 - test_logger - INFO - ======================执行【风险任务基本流程】 自动化测试编号：自动化测试_2025-11-07_36======================
+2025-11-07 17:29:30,530 - test_logger - INFO - ▶ 开始问题分析、分析评价、制定措施步骤
+2025-11-07 17:30:11,155 - test_logger - ERROR - ❌【识别危险源】失败:Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role("button").get_by_text("识别危险源")
+    - locator resolved to <span class="">…</span>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="el-loading-mask is-fullscreen">…</div> intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="el-loading-mask is-fullscreen">…</div> intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    3 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="el-loading-mask is-fullscreen">…</div> intercepts pointer events
+    - retrying click action
+      - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - <div data-v-dd498786="" class="h-[var(--tags-view-height)] flex">…</div> from <div data-v-915f4b0b="" class="fixed top-0 left-0 z-10 w-[calc(100%-var(--left-menu-max-width))] !left-[var(--left-menu-max-width)]">…</div> subtree intercepts pointer events
+  - retrying click action
+    - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+  - element was detached from the DOM, retrying
+
+2025-11-07 17:30:11,156 - test_logger - ERROR - 测试异常，中止原因：Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role("button").get_by_text("识别危险源")
+    - locator resolved to <span class="">…</span>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="el-loading-mask is-fullscreen">…</div> intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="el-loading-mask is-fullscreen">…</div> intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    3 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div class="el-loading-mask is-fullscreen">…</div> intercepts pointer events
+    - retrying click action
+      - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - <div data-v-dd498786="" class="h-[var(--tags-view-height)] flex">…</div> from <div data-v-915f4b0b="" class="fixed top-0 left-0 z-10 w-[calc(100%-var(--left-menu-max-width))] !left-[var(--left-menu-max-width)]">…</div> subtree intercepts pointer events
+  - retrying click action
+    - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+  - element was detached from the DOM, retrying
+
+2025-11-07 17:30:11,500 - test_logger - ERROR - 📸 测试失败截图已保存: D:\work\auto_guohang\tests\flow_test\logs\screenshots\fail_test_risk_task_process_20251107_173011.png
