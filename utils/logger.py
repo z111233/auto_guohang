@@ -17,8 +17,9 @@ def get_logger(
     backup_count=5
 ):
     """增强版日志封装"""
+    timestamp = datetime.now().strftime("%Y%m%d-%H%M%S")
     os.makedirs(log_dir, exist_ok=True)
-    log_file = os.path.join(log_dir, f"test_{datetime.now().strftime('%Y%m%d')}.log")
+    log_file = os.path.join(log_dir, f"test_{timestamp}.log")
 
     logger = logging.getLogger(name)
     logger.setLevel(logging.DEBUG)  # 总体设为 DEBUG

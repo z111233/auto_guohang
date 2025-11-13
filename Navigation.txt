@@ -1,0 +1,37 @@
+***导航页***
+
+引言：
+    本文档为项目中常量及一些页面做专门的解释
+
+
+常量：
+    py文件：
+        config.py ： 每个测试流程登录的账号
+            RISK_TASK_USERCODE ： test_risk_task 账号 用户编号
+
+        constants.py :  与登录账号绑定的信息，在测试流程中使用
+            MANAGER_CODE ： 本级经理编号
+            RESPONSIBLE_UNIT ： 责任单位
+            RESPONSIBLE_CODE ： 责任人员编号
+            RESPONSIBLE_PERSON ： 责任人员名称
+            VERIFICATION_UNIT ： 验证单位
+            VERIFIER_CODE ： 验证人员编号
+            VERIFICATION_PERSON ： 验证人员名称
+
+
+
+页面（page）:  相应page中存储当前页面的方法
+
+    home_page ： 主界面
+
+    login_page :  登录界面
+
+    page_redirection :  页面间的跳转
+
+    risk_task ： 风险管理模块
+        risk_task :  风险管理任务-风险任务界面
+        risk_details :  风险管理任务-任务详情页
+        add_hazard_source :  风险管理任务-新增危险源页
+
+
+

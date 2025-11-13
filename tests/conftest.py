@@ -81,7 +81,7 @@ def screenshot_on_fail(request, page):
         ts = time.strftime("%Y%m%d_%H%M%S")
         main_script_path = request.node.fspath.strpath
         # screenshot_dir = main_script_path + "/logs/screenshots"
-        screenshot_dir = os.path.join(os.path.dirname(main_script_path), 'logs','screenshots')
+        screenshot_dir = os.path.join(os.path.dirname(main_script_path), 'logs','screenshots', ts)
         os.makedirs(screenshot_dir, exist_ok=True)
 
         # 清理文件名
@@ -94,41 +94,6 @@ def screenshot_on_fail(request, page):
         except Exception as e:
             logger.error(f"截图失败: {e}")
 """import pytest
-from playwright.sync_api import sync_playwright
-from utils.helpers import load_config
-from utils.logger import get_logger
-import os
-import time
-
-config = load_config()
-logger = get_logger()
-
-@pytest.fixture(scope="session")
-def browser_context():
-    管理浏览器上下文
-    with sync_playwright() as p:
-        browser = p.chromium.launch(
-            headless=config["browser"]["headless"],
-            slow_mo=config["browser"]["slow_mo"],
-        )
-        context = browser.new_context()
-        yield context
-        browser.close()
-
-
-@pytest.fixture(autouse=True)
-def screenshot_on_fail(request, browser_context):
-    当测试失败时自动截图
-    page = browser_context.new_page()
-    yield page
-    # teardown 阶段检查结果
-    if hasattr(request.node, "rep_call") and request.node.rep_call.outcome == "failed":
-        ts = time.strftime("%Y%m%d_%H%M%S")
-        os.makedirs("logs", exist_ok=True)  # 确保目录存在
-        path = os.path.join("logs", f"fail_{request.node.name}_{ts}.png")
-        page.screenshot(path=path)
-        logger.error(f"测试失败，已截图保存：{path}")
-    page.close()
 
 
 # pytest hook: 保存测试阶段的执行结果(report)
