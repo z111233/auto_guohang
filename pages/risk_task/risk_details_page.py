@@ -25,11 +25,8 @@ class RiskDetailsPage(BasePage):
         提交风险经理
         """
         try:
-            self.page.locator(".el-table__row").filter(has_text=auto_name).get_by_role('button').get_by_text('处理').click()
-            self.page.wait_for_load_state("networkidle")
             self.page.get_by_role('button').get_by_text('提交审批').click()
-            self.page.get_by_role('radiogroup').get_by_text('本级风险经理', exact=True).click()
-            self.page.get_by_role('button').get_by_text('提交', exact=True).click()
+            self.page.get_by_role('button').get_by_text('确定', exact=True).click()
             self.page.wait_for_load_state("networkidle")
         except Exception as e:
             logger.error(f'❌【提交风险经理审批】失败:{str(e)}')

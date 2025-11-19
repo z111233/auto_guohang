@@ -81,7 +81,7 @@ def screenshot_on_fail(request, page):
         ts = time.strftime("%Y%m%d_%H%M%S")
         main_script_path = request.node.fspath.strpath
         # screenshot_dir = main_script_path + "/logs/screenshots"
-        screenshot_dir = os.path.join(os.path.dirname(main_script_path), 'logs','screenshots', ts)
+        screenshot_dir = os.path.join(os.path.dirname(main_script_path),'screenshots', ts)
         os.makedirs(screenshot_dir, exist_ok=True)
 
         # 清理文件名

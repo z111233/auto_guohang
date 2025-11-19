@@ -14,7 +14,7 @@ class RiskTask(BasePage):
         """
         # 新增风险任务
         try:
-            self.page.locator('.items-center').get_by_text("新增风险任务").click()
+            self.page.locator('.el-card__body .items-center').get_by_text("定期评估").first.click()
             self.page.locator(".el-form-item").filter(has_text='任务名称').locator('.el-input__inner').type(auto_name,
                                                                                                             delay=100)
             self.page.locator(".el-form-item").filter(has_text='背景描述').locator('.el-textarea__inner').type("占位符",

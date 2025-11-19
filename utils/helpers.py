@@ -63,3 +63,4 @@ def update_run_config(config_path="config/auto.yaml"):
 config = load_config()
 count = update_run_config()
 auto_name = f'自动化测试_{date}_{count}'
+# auto_name = f'自动化测试_2025-11-15_54'

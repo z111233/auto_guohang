@@ -11,7 +11,7 @@ class HomePage(BasePage):
         """
         当前账号退出登录
         """
-        logger.info("🔄 正在退出登录")
+        # logger.info("🔄 正在退出登录")
         self.page.locator('.h-full .el-dropdown').get_by_role('button').locator('.el-avatar').click()
         self.page.get_by_role('menuitem').get_by_text('退出系统').click()
         self.page.wait_for_load_state("networkidle")  # 等待网络空闲
@@ -19,12 +19,12 @@ class HomePage(BasePage):
         time.sleep(3)
         count = self.page.get_by_text('欢迎登录').count()
         if count:
-            logger.info("✅ 已退出系统！")
+            logger.info("✅ 已退出账号")
             # 刷新
             self.page.reload()
             self.page.wait_for_load_state("networkidle")
         else:
-            error = "🔴 退出系统失败！"
+            error = "🔴 退出账号失败！"
             logger.Error(error)
             raise ValueError(error)
 

@@ -1,5 +1,5 @@
 # ================= 基础 URL 配置 =================
-base_url: "http://10.150.166.163:8602/index"
+base_url: "http://10.150.166.163:8604/index"
 #base_url: "http://10.150.175.5:8602/index"
 login_path: "/login?redirect=/system/roles"
 home_path: "/index"
@@ -10,37 +10,119 @@ login:
   password: "GXBxeG9+L"
 
 # ================= 登录凭证 =================
-login_zy_f:
-  username: "bjhkfxzy"
+
+
+# ========= 风险专员 =========
+
+  # 自动化测试风险专员--安全监察部
+login_auto_fxzy:
+  username: "autofxzy"
+  password: "GXBxeG9+L"
+  unit: '安全监察部'
+  rolename: '自动化风险专员'
+
+
+  # 自动化测试风险经理--安全监察部
+login_auto_fxjl:
+  username: "autofxjl"
   password: "GXBxeG9+L"
 
-login_jl_f:
-  username: "bjhkfxjl"
+  # 自动化测试风险专员--国航飞行总队
+login_auto_fxzy_2:
+  username: "autofxzy2"
+  password: "GXBxeG9+L"
+  unit: '安全监察部-国航飞行总队'
+  rolename: '风险专员自动二级'
+
+
+# 自动化风险经理-国航飞行总队
+login_auto_fxjl_2:
+  username: "autofxjl2"
   password: "GXBxeG9+L"
 
-# 风险专员
-login_zy_z:
-  username: "ghfxzy"
+
+# 自动化风险专员-总队四大队
+login_auto_fxzy_3:
+  username: "autofxzy3"
+  password: "GXBxeG9+L"
+  unit: '安全监察部-国航飞行总队-总队四大队'
+  rolename: '风险专员自动三级'
+
+
+# 自动化风险经理-总队四大队
+login_auto_fxjl_3:
+  username: "autofxjl3"
   password: "GXBxeG9+L"
 
-# 风险经理
-login_jl_z:
-  username: "ghfxjl"
+
+# 西南分公司-风险专员
+login_xn_auto_fxzy_2:
+  username: "xnautofxzy2"
   password: "GXBxeG9+L"
-  character: "国际风险经理"
+  unit: '安全监察部-西南分公司'
+  rolename: '西南自动化风险专员'
 
 
-login_zrzy_z:
-    username: "zrzybbb"
-    password: "wavebach"
-    # 整改单位/部门
-    rectification_unit: '国航'
-    # 措施负责人
-    charge: '责任专员'
+# 西南分公司-风险经理
+login_xn_auto_fxjl_2:
+  username: "xnautofxjl2"
+  password: "GXBxeG9+L"
 
-login_zrjl_z:
-    username: "zrjlbbb"
-    password: "wavebach"
+
+# ========= 责任专员 =========
+
+# 自动化测试责任专员--安全监察部
+login_auto_zrzy:
+  username: "autozrzy"
+  password: "GXBxeG9+L"
+  unit: '安全监察部'
+  rolename: '自动化责任专员'
+
+
+# 自动化测试责任经理--安全监察部
+login_auto_zrjl:
+  username: "autozrjl"
+  password: "GXBxeG9+L"
+
+
+# 自动化责任专员-国航飞行总队
+login_auto_zrzy_2:
+  username: "autozrzy2"
+  password: "GXBxeG9+L"
+
+
+# 自动化责任经理-国航飞行总队
+login_auto_zrjl_2:
+  username: "autozrjl2"
+  password: "GXBxeG9+L"
+
+
+# 自动化责任专员-总队四大队
+login_auto_zrzy_3:
+  username: "autozrzy3"
+  password: "GXBxeG9+L"
+  unit: '总队四大队'
+  rolename: '责任专员自动三级'
+
+
+# 自动化责任经理-总队四大队
+login_auto_zrjl_3:
+  username: "autozrjl3"
+  password: "GXBxeG9+L"
+
+
+# 西南分公司-责任专员
+login_xn_auto_zrzy_2:
+  username: "xnautozrzy2"
+  password: "GXBxeG9+L"
+  unit: '西南分公司'
+  rolename: '西南自动化责任专员'
+
+
+# 西南分公司-责任经理
+login_xn_auto_zrjl_2:
+  username: "xnautozrjl2"
+  password: "GXBxeG9+L"
 
 
 
