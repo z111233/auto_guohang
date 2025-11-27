@@ -55,7 +55,7 @@ def test_risk_task_process(browser, page):
         add_hazard_source.analysis_and_evaluation(auto_name, matrix_rank='一级')
 
         # 制定措施并提交审批
-        add_hazard_source.formulate_measures(risk_officer)
+        add_hazard_source.formulate_measures(responsible_person,verification_person)
         risk_detail.submit_to_manager(auto_name)
         home_page.quit(page)
 
@@ -63,7 +63,6 @@ def test_risk_task_process(browser, page):
         logger.info('▶ 本级经理审批')
         login_page.login(risk_manager)
         home_page.get_in_by_menu(first_level_menu='风险管理', second_level_menu='风险管理任务')
-        PageJumpTools.jump_to_detail_page(auto_name,button='审批')
         risk_detail.pass_the_measure_approval(auto_name)
         home_page.quit(page)
 
@@ -86,12 +85,14 @@ def test_risk_task_process(browser, page):
 
         # 措施更新
         home_page.page.reload()
-        PageJumpTools.jump_to_step_pages('措施落实')
+        PageJumpTools.jump_to_step_pages('措施更新')
         dialog_page.update_measures()
+        home_page.quit(page)
+
 
         # 进入断言测试
         logger.info('进入断言测试')
-        home_page.page.reload()
+        login_page.login(risk_officer)
         home_page.get_in_by_menu(first_level_menu='风险管理', second_level_menu='风险管理任务')
         PageAssertTools.assert_test_risk_task(auto_name)
         logger.info('✅ ======================【风险任务基本流程】执行成功======================')
