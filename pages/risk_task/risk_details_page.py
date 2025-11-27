@@ -25,7 +25,7 @@ class RiskDetailsPage(BasePage):
         提交风险经理
         """
         try:
-            self.page.get_by_role('button').get_by_text('提交审批').click()
+            self.page.get_by_text('提交审批').click()
             self.page.get_by_role('button').get_by_text('确定', exact=True).click()
             self.page.wait_for_load_state("networkidle")
         except Exception as e:
@@ -39,6 +39,10 @@ class RiskDetailsPage(BasePage):
         auto_name: 危险源名称   例如：自动化测试_2025-10-27_50
         """
         try:
+            self.page.locator('.el-card__body .tab-btn').get_by_text('待审批').click()
+            self.page.wait_for_load_state("networkidle")
+            self.page.locator(".el-table__row").get_by_role('button').get_by_text('审批').nth(-1).click()
+            self.page.wait_for_load_state("networkidle")  # 等待网络空闲
             self.page.locator(".el-card__body .relative").filter(has_text=auto_name).locator('.el-checkbox__input').click()
             self.page.locator('[type="button"]').get_by_text('批量审批').click()
             self.page.wait_for_load_state("networkidle")  # 等待网络空闲

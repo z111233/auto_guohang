@@ -14,21 +14,21 @@ class LoginPage(BasePage):
         full_url = config["base_url"]
         self.open(full_url)
 
-    def login(self, usercode: str = None) -> None:
+    def login(self, user: dict = None) -> None:
 
         username = ''
         password = ''
 
         # 从 config 获取默认值
-        if usercode is not None:
-            username = config[usercode]["username"]
-            password = config[usercode]["password"]
+        if user is not None:
+            username = user.get("username", "")
+            password = user.get("password", "")
 
-        if username is not None and username != '' and password is not None and password != '':
+        if username and password:
             self.login_by_password(username, password)
         else:
             logger.error("❌ 没有找到登录账号，登录失败")
-            raise ValueError("用户编号（usercode）不能为空")
+            raise ValueError("登录失败：用户名和密码不能为空（user字典需包含username/password键）")
 
     def login_by_password(self, username: str = None, password: str = None) -> None:
 

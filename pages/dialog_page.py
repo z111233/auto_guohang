@@ -47,11 +47,8 @@ class DialogPage(BasePage):
             # 加载等待数据更新完成
             self.page.locator('.el-button').get_by_text('差异对比').click()
             self.page.wait_for_load_state("networkidle")
-            self.page.locator('.el-drawer__body .el-select__selection').get_by_text('请选择措施级别').click()
-            self.page.get_by_role("option").get_by_text('部门级').click()
             self.page.locator('[placeholder="请输入手册依据"]').type('测试占位符', delay=100)
             self.page.locator('[placeholder="请输入章节条款"]').type('测试占位符', delay=100)
-            self.page.locator('[placeholder="请输入措施描述"]').type('测试占位符', delay=100)
             self.page.locator('.dialog-footer').get_by_text('提交', exact=True).first.click()
             self.page.wait_for_load_state("networkidle")
             logger.info("✅ 【措施更新】成功")

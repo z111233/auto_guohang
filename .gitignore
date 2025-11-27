@@ -1,8 +1,6 @@
 # 忽略日志文件与错误截图
 logs/
 screenshots/
-
-# 忽略配置文件
-*.yaml
+config/
 
 

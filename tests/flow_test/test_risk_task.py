@@ -8,7 +8,8 @@ from pages.risk_task.add_hazard_source_page import AddHazardSource
 from pages.dialog_page import DialogPage
 from pages.risk_task.risk_details_page import RiskDetailsPage
 from pages.risk_task.risk_task_page import RiskTask
-from utils.config import Level_2_Risk_Officer,Level_2_Risk_Manager
+
+from utils.excel_reader import get_test_account
 from utils.helpers import auto_name
 from utils.logger import  logger
 
@@ -18,8 +19,10 @@ def test_risk_task_process(browser, page):
 
     try:
 
-        risk_officer= Level_2_Risk_Officer
-        risk_manager = Level_2_Risk_Manager
+        risk_officer = get_test_account('login_auto_fxzy_2')
+        risk_manager = get_test_account('login_auto_fxjl_2')
+        responsible_person = get_test_account('login_auto_fxzy_2')
+        verification_person = get_test_account('login_fxzd_auto_3')
 
         # 登录
         login_page = LoginPage(page)
@@ -66,7 +69,7 @@ def test_risk_task_process(browser, page):
 
         # 责任人填写落实情况并提交
         logger.info('▶ 责任人填写落实情况并提交')
-        login_page.login(risk_officer)
+        login_page.login(responsible_person)
         home_page.get_in_by_menu(first_level_menu='风险管理', second_level_menu='风险管理任务')
         PageJumpTools.jump_to_detail_page(auto_name, button='处理')
         PageJumpTools.jump_to_step_pages('措施落实')
@@ -74,9 +77,9 @@ def test_risk_task_process(browser, page):
         dialog_page.input_the_implementation_status()
         home_page.quit(page)
 
-        # 验证人落实验证并提交验证结果
+        # 验证人落实验证并提交验证结果ll
         logger.info('▶ 验证人落实验证并提交验证结果')
-        login_page.login(risk_officer)
+        login_page.login(verification_person)
         home_page.get_in_by_menu(first_level_menu='风险管理', second_level_menu='风险管理任务')
         PageJumpTools.jump_to_implementation_verification_page(auto_name)
         dialog_page.implementation_verification_risk()

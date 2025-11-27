@@ -48,8 +48,6 @@ class AddHazardSource(BasePage):
             matrix_rank: 矩阵等级
         """
         try:
-            self.page.locator(".form-card--add").get_by_text('添加').click()
-            self.page.wait_for_load_state("networkidle")
             self.page.locator(".el-card__body .el-row .el-col").filter(has_text='手册依据').locator('.el-input__inner').type(auto_name,delay=100)
             self.page.locator(".el-card__body .el-row .el-col").filter(has_text='章节/条款').locator('.el-input__inner').type('占位符',delay=100)
             self.page.locator(".el-table__body-wrapper .el-table__row").locator('[style*=background-color]').get_by_text(matrix_rank).first.click()
@@ -64,7 +62,7 @@ class AddHazardSource(BasePage):
             logger.error(f'❌【分析评价】失败:{str(e)}')
 
 
-    def formulate_measures(self, usercode, measure_category='长期措施', matrix_rank='一级'):
+    def formulate_measures(self, responsible_user, verification_user, measure_category='长期措施', matrix_rank='一级'):
         """
         制定措施
         参数：
@@ -74,45 +72,34 @@ class AddHazardSource(BasePage):
         """
         try:
 
-            responsible_unit = config[usercode]['unit']
-            responsible_person = config[usercode]['rolename']
-            verification_unit = config[usercode]['unit']
-            verification_person = config[usercode]['rolename']
+            responsible_unit = responsible_user.get('unit',"")
+            responsible_person = responsible_user.get('rolename',"")
+            verification_unit = verification_user.get('unit',"")
+            verification_person = verification_user.get('rolename',"")
 
-            if responsible_unit is None or responsible_person is None or verification_unit is None or verification_person is None:
-                raise ValueError("请输入完整数据")
-            else:
+            if responsible_unit and responsible_person and verification_unit and verification_person:
                 responsible_units = responsible_unit.split('-')
                 verification_units = verification_unit.split('-')
+            else:
+                raise ValueError("请输入完整数据")
 
             # 制定措施并提交
-            self.page.locator(".form-card--add").get_by_text('添加').click()
-            self.page.wait_for_load_state("networkidle")
             self.page.locator(".el-col").filter(has_text='措施类别').click()
             self.page.locator('[aria-hidden="false"]').get_by_text(measure_category).click()
             self.page.locator(".el-col").filter(has_text='措施类型').click()
             self.page.locator('[aria-hidden="false"]').get_by_text('技术').click()
             self.page.get_by_role('radiogroup').get_by_text('半年', exact=True).click()
             self.page.locator(".el-card__body .el-row .el-col").filter(has_text='措施描述').locator('.el-textarea__inner').type('占位符', delay=100)
-            self.page.locator(".el-col").filter(has_text='责任单位').click()
-            for i, unit in enumerate(responsible_units):
-                if i == len(responsible_units) - 1:  # len(arr)-1 是最后一个元素的索引
-                    self.page.locator('[aria-hidden="false"] .el-select-dropdown__list').get_by_text(
-                        unit).click()
-                else:
-                    self.page.locator('[aria-hidden="false"] .el-select-dropdown__list .el-tree-node__content').filter(
-                        has_text=unit).locator('.el-icon').click()
-            self.page.locator(".el-col").filter(has_text='责任人员').click()
-            self.page.locator('[aria-hidden="false"] .el-select-dropdown__list').get_by_text(responsible_person).click()
             self.page.locator(".el-card__body .el-row .el-col").filter(has_text='验证标准').locator('.el-textarea__inner').type('占位符', delay=100)
             self.page.locator(".el-col").filter(has_text='验证单位').click()
             for i, unit in enumerate(verification_units):
-                if i == len(responsible_units) - 1:  # len(arr)-1 是最后一个元素的索引
+                if i == len(verification_units) - 1:  # len(arr)-1 是最后一个元素的索引
                     self.page.locator('[aria-hidden="false"] .el-select-dropdown__list').get_by_text(
                         unit).click()
                 else:
-                    self.page.locator('[aria-hidden="false"] .el-select-dropdown__list .el-tree-node__content').filter(
-                        has_text=unit).locator('.el-icon').click()
+                    pass
+                    # self.page.locator('[aria-hidden="false"] .el-select-dropdown__list .el-tree-node__content').filter(
+                    #     has_text=unit).locator('.el-icon').click()
             self.page.locator(".el-col").filter(has_text='验证人员').click()
             self.page.locator('[aria-hidden="false"] .el-select-dropdown__list').get_by_text(verification_person).click()
             self.page.locator(".el-table__body-wrapper .el-table__row").locator('[style*=background-color]').get_by_text(matrix_rank).first.click()

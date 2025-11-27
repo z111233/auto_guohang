@@ -4,22 +4,6 @@
     本文档为项目中常量及一些页面做专门的解释
 
 
-常量：
-    py文件：
-        config.py ： 每个测试流程登录的账号
-            RISK_TASK_USERCODE ： test_risk_task 账号 用户编号
-
-        constants.py :  与登录账号绑定的信息，在测试流程中使用
-            MANAGER_CODE ： 本级经理编号
-            RESPONSIBLE_UNIT ： 责任单位
-            RESPONSIBLE_CODE ： 责任人员编号
-            RESPONSIBLE_PERSON ： 责任人员名称
-            VERIFICATION_UNIT ： 验证单位
-            VERIFIER_CODE ： 验证人员编号
-            VERIFICATION_PERSON ： 验证人员名称
-
-
-
 页面（page）:  相应page中存储当前页面的方法
 
     home_page ： 主界面
