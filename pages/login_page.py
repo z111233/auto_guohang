@@ -14,6 +14,7 @@ class LoginPage(BasePage):
         full_url = config["base_url"]
         self.open(full_url)
 
+    @BasePage.capture_html_on_call
     def login(self, user: dict = None) -> None:
 
         username = ''

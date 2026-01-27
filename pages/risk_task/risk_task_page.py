@@ -8,6 +8,7 @@ class RiskTask(BasePage):
     风险任务-风险管理任务-风险任务界面
     """
 
+    @BasePage.capture_html_on_call
     def add_risk_task(self, auto_name):
         """
         新增风险任务

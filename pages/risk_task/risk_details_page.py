@@ -8,6 +8,7 @@ class RiskDetailsPage(BasePage):
         风险任务-风险管理任务-任务详情页
     """
 
+    @BasePage.capture_html_on_call
     def identify_hazards(self):
         """
         识别危险源
@@ -20,6 +21,7 @@ class RiskDetailsPage(BasePage):
             logger.error(f'❌【识别危险源】失败:{str(e)}')
             raise
 
+    @BasePage.capture_html_on_call
     def submit_to_manager(self, auto_name):
         """
         提交风险经理
@@ -32,7 +34,7 @@ class RiskDetailsPage(BasePage):
             logger.error(f'❌【提交风险经理审批】失败:{str(e)}')
             raise
 
-
+    @BasePage.capture_html_on_call
     def pass_the_measure_approval(self, auto_name):
         """
         制定措施审批流程通过

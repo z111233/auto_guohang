@@ -6,6 +6,8 @@ class AddHazardSource(BasePage):
     """
     风险任务-风险管理任务-新增危险源页
     """
+
+    @BasePage.capture_html_on_call
     def add_hazard_source(self, auto_name):
         """
         新增危险源
@@ -38,7 +40,7 @@ class AddHazardSource(BasePage):
         except Exception as e:
             logger.error(f'❌【新增危险源】失败:{str(e)}')
 
-
+    @BasePage.capture_html_on_call
     def analysis_and_evaluation(self, auto_name, action='采取', matrix_rank='一级'):
         """
         分析评价
@@ -62,6 +64,7 @@ class AddHazardSource(BasePage):
             logger.error(f'❌【分析评价】失败:{str(e)}')
 
 
+    @BasePage.capture_html_on_call
     def formulate_measures(self, responsible_user, verification_user, measure_category='长期措施', matrix_rank='一级'):
         """
         制定措施

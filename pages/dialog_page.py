@@ -5,6 +5,7 @@ from utils.logger import logger
 
 class DialogPage(BasePage):
 
+    @BasePage.capture_html_on_call
     def input_the_implementation_status(self):
         """
         填写落实情况
@@ -21,6 +22,7 @@ class DialogPage(BasePage):
             logger.error(f'❌【填写落实情况】失败:{str(e)}')
             raise
 
+    @BasePage.capture_html_on_call
     def implementation_verification_risk(self):
         """
         落实验证步骤操作
@@ -39,6 +41,7 @@ class DialogPage(BasePage):
             logger.error(f'❌【录入验证结果】失败:{str(e)}')
             raise
 
+    @BasePage.capture_html_on_call
     def update_measures(self):
         """
         更新措施
@@ -56,6 +59,7 @@ class DialogPage(BasePage):
             logger.error(f'❌【措施更新】失败:{str(e)}')
             raise
 
+    @BasePage.capture_html_on_call
     def measure_approval(self, auto_name):
         """
         审批措施
@@ -72,7 +76,7 @@ class DialogPage(BasePage):
             logger.error(f'❌【审批制定措施】失败:{str(e)}')
             raise
 
-
+    @BasePage.capture_html_on_call
     def implementation_of_measures(self, process_report=False):
         """
         措施落实
@@ -103,7 +107,7 @@ class DialogPage(BasePage):
             logger.error(f'❌【填写落实情况步骤】失败:{str(e)}')
             raise
 
-
+    @BasePage.capture_html_on_call
     def implementation_approval(self):
         """
         落实审批
@@ -121,7 +125,7 @@ class DialogPage(BasePage):
             logger.error(f'❌【审批措施落实】失败:{str(e)}')
             raise
 
-
+    @BasePage.capture_html_on_call
     def implementation_verification_prevent(self, usercode):
         """
         落实验证
@@ -139,7 +143,7 @@ class DialogPage(BasePage):
             logger.error(f'❌【落实验证步骤】失败:{str(e)}')
             raise
 
-
+    @BasePage.capture_html_on_call
     def enter_verification_results(self, usercode ,verification_results=True):
         """
         录入验证结果
@@ -164,7 +168,7 @@ class DialogPage(BasePage):
             logger.error(f'❌【录入验证结果】失败:{str(e)}')
             raise
 
-
+    @BasePage.capture_html_on_call
     def verification_and_approval(self):
 
         """验证审批"""

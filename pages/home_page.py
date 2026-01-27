@@ -28,7 +28,7 @@ class HomePage(BasePage):
             logger.Error(error)
             raise ValueError(error)
 
-
+    @BasePage.capture_html_on_call
     def get_in_by_menu(self, first_level_menu: str = None, second_level_menu: str = None, third_level_menu: str = None):
         """
         进入菜单页
